@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — Raid Battles
+X-WR-CALNAME:Pokémon Go — Raid Battles
+X-WR-CALDESC:Pokémon Go Raid Battles events.
+BEGIN:VEVENT
+UID:scraped-duck-ho-oh-in-5-star-raid-battles-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261216T060000Z
+DTEND:20261222T220000Z
+SUMMARY:Raid Battles — Ho-Oh in 5-star Raid Battles
+DESCRIPTION:<a href="https://leekduck.com/events/ho-oh-in-5-star-raid-batt
+ les-december-2026/">Ho-Oh in 5-star Raid Battles</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/ho-oh-in-5-star-raid-battles-dec
+ ember-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/hooh.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Ho-Oh in 5-star Raid Batt
+ les
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/h
+ ooh.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-skarmory-in-mega-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261216T060000Z
+DTEND:20261222T220000Z
+SUMMARY:Raid Battles — Mega Skarmory in Mega Raids
+DESCRIPTION:<a href="https://leekduck.com/events/mega-skarmory-in-mega-rai
+ ds-december-2026/">Mega Skarmory in Mega Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-skarmory-in-mega-raids-dece
+ mber-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Skarmory in Mega Rai
+ ds
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-lugia-in-5-star-raid-battles-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261223T060000Z
+DTEND:20261229T220000Z
+SUMMARY:Raid Battles — Lugia in 5-star Raid Battles
+DESCRIPTION:<a href="https://leekduck.com/events/lugia-in-5-star-raid-batt
+ les-december-2026/">Lugia in 5-star Raid Battles</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/lugia-in-5-star-raid-battles-dec
+ ember-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Lugia in 5-star Raid Batt
+ les
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/l
+ ugia-raids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-glalie-in-mega-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261223T060000Z
+DTEND:20261229T220000Z
+SUMMARY:Raid Battles — Mega Glalie in Mega Raids
+DESCRIPTION:<a href="https://leekduck.com/events/mega-glalie-in-mega-raids
+ -december-2026/">Mega Glalie in Mega Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-glalie-in-mega-raids-decemb
+ er-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Glalie in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-shadow-dialga-in-shadow-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261202T060000Z
+DTEND:20270105T220000Z
+SUMMARY:Raid Battles — Shadow Dialga in Shadow Raids
+DESCRIPTION:<a href="https://leekduck.com/events/shadow-dialga-in-shadow-r
+ aids-december-2026/">Shadow Dialga in Shadow Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/shadow-dialga-in-shadow-raids-de
+ cember-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Shadow Dialga in Shadow R
+ aids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/d
+ ialgaraids.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-falinks-in-mega-raids-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261230T060000Z
+DTEND:20270105T220000Z
+SUMMARY:Raid Battles — Mega Falinks in Mega Raids
+DESCRIPTION:<a href="https://leekduck.com/events/mega-falinks-in-mega-raid
+ s-december-2026/">Mega Falinks in Mega Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-falinks-in-mega-raids-decem
+ ber-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Falinks in Mega Raid
+ s
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-tornadus-thundurus-landorus-therian-formes-in-5-star-raid
+ -battles-december-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261230T060000Z
+DTEND:20270105T220000Z
+SUMMARY:Raid Battles — Tornadus\, Thundurus\, and Landorus (Therian Form
+ es) in 5-star Raid Battles
+DESCRIPTION:<a href="https://leekduck.com/events/tornadus-thundurus-landor
+ us-therian-formes-in-5-star-raid-battles-december-2026/">Tornadus\, Thundu
+ rus\, and Landorus (Therian Formes) in 5-star Raid Battles</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/tornadus-thundurus-landorus-ther
+ ian-formes-in-5-star-raid-battles-december-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landor
+ us-go-tour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Tornadus\, Thundurus\, an
+ d Landorus (Therian Formes) in 5-star Raid Battles
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/t
+ ornadus-thundurus-landorus-go-tour.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-latios-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20270106T060000Z
+DTEND:20270112T220000Z
+SUMMARY:Raid Battles — Mega Latios in Mega Raids
+DESCRIPTION:<a href="https://leekduck.com/events/mega-latios-in-mega-raids
+ -january-2027/">Mega Latios in Mega Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-latios-in-mega-raids-januar
+ y-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.j
+ pg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Latios in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-latios-mega-latias.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-latias-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20270113T060000Z
+DTEND:20270119T220000Z
+SUMMARY:Raid Battles — Mega Latias in Mega Raids
+DESCRIPTION:<a href="https://leekduck.com/events/mega-latias-in-mega-raids
+ -january-2027/">Mega Latias in Mega Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-latias-in-mega-raids-januar
+ y-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.j
+ pg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Latias in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-latios-mega-latias.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-mawile-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20270120T060000Z
+DTEND:20270126T220000Z
+SUMMARY:Raid Battles — Mega Mawile in Mega Raids
+DESCRIPTION:<a href="https://leekduck.com/events/mega-mawile-in-mega-raids
+ -january-2027/">Mega Mawile in Mega Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-mawile-in-mega-raids-januar
+ y-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Mawile in Mega Raids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-raikou-entei-suicune-in-5-star-raid-battles-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20270120T060000Z
+DTEND:20270126T220000Z
+SUMMARY:Raid Battles — Raikou\, Entei\, and Suicune in 5-star Raid Battl
+ es
+DESCRIPTION:<a href="https://leekduck.com/events/raikou-entei-suicune-in-5
+ -star-raid-battles-january-2027/">Raikou\, Entei\, and Suicune in 5-star R
+ aid Battles</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/raikou-entei-suicune-in-5-star-r
+ aid-battles-january-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Raikou\, Entei\, and Suic
+ une in 5-star Raid Battles
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/u
+ ltrabonusbeasts.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-shadow-palkia-in-shadow-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20270106T060000Z
+DTEND:20270202T220000Z
+SUMMARY:Raid Battles — Shadow Palkia in Shadow Raids
+DESCRIPTION:<a href="https://leekduck.com/events/shadow-palkia-in-shadow-r
+ aids-january-2027/">Shadow Palkia in Shadow Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/shadow-palkia-in-shadow-raids-ja
+ nuary-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Shadow Palkia in Shadow R
+ aids
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/p
+ alkiaraid.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-mega-steelix-in-mega-raids-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20270127T060000Z
+DTEND:20270202T220000Z
+SUMMARY:Raid Battles — Mega Steelix in Mega Raids
+DESCRIPTION:<a href="https://leekduck.com/events/mega-steelix-in-mega-raid
+ s-january-2027/">Mega Steelix in Mega Raids</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/mega-steelix-in-mega-raids-janua
+ ry-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Mega Steelix in Mega Raid
+ s
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/m
+ ega-default.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-reshiram-in-5-star-raid-battles-january-2027
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20270127T060000Z
+DTEND:20270202T220000Z
+SUMMARY:Raid Battles — Reshiram in 5-star Raid Battles
+DESCRIPTION:<a href="https://leekduck.com/events/reshiram-in-5-star-raid-b
+ attles-january-2027/">Reshiram in 5-star Raid Battles</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Raid Battles
+URL;VALUE=URI:https://leekduck.com/events/reshiram-in-5-star-raid-battles-
+ january-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/reshiram.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Raid Battles — Reshiram in 5-star Raid B
+ attles
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/r
+ eshiram.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR

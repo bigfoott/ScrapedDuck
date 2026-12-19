@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — Timed Research
+X-WR-CALNAME:Pokémon Go — Timed Research
+X-WR-CALDESC:Pokémon Go Timed Research events.
+BEGIN:VEVENT
+UID:scraped-duck-holiday-gift-timed-research
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261225T000000Z
+DTEND:20261228T200000Z
+SUMMARY:Timed Research — Holiday Gift Timed Research
+DESCRIPTION:<a href="https://leekduck.com/events/holiday-gift-timed-resear
+ ch/">Holiday Gift Timed Research</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Timed Research
+URL;VALUE=URI:https://leekduck.com/events/holiday-gift-timed-research/
+IMAGE:https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Timed Research — Holiday Gift Timed Rese
+ arch
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/w
+ inter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-duolingo-timed-research-2026
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261117T010000Z
+DTEND:20261231T235900Z
+SUMMARY:Timed Research — Pokémon GO and Duolingo Timed Research
+DESCRIPTION:<a href="https://leekduck.com/events/duolingo-timed-research-2
+ 026/">Pokémon GO and Duolingo Timed Research</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Timed Research
+URL;VALUE=URI:https://leekduck.com/events/duolingo-timed-research-2026/
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-
+ 11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Timed Research — Pokémon GO and Duoling
+ o Timed Research
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-
+ research-2026.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-earn-xp-every-day
+SEQUENCE:0
+DTSTAMP:20261219T201726Z
+DTSTART:20261215T100000Z
+DTEND:20270103T100000Z
+SUMMARY:Timed Research — Earn XP Every Day
+DESCRIPTION:<a href="https://leekduck.com/events/earn-xp-every-day/">Earn 
+ XP Every Day</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Timed Research
+URL;VALUE=URI:https://leekduck.com/events/earn-xp-every-day/
+IMAGE:https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Timed Research — Earn XP Every Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/w
+ inter-timed-research.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR
