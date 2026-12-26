@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScrapedDuck//Scraped LeekDuck Events//EN
+NAME:Pokémon Go — Max Battles
+X-WR-CALNAME:Pokémon Go — Max Battles
+X-WR-CALDESC:Pokémon Go Max Battles events.
+BEGIN:VEVENT
+UID:scraped-duck-gigantamax-inteleon-max-battle-day-makeup
+SEQUENCE:0
+DTSTAMP:20261226T164427Z
+DTSTART:20270117T140000Z
+DTEND:20270117T170000Z
+SUMMARY:Max Battles — [Makeup] Gigantamax Inteleon Max Battle Day
+DESCRIPTION:<a href="https://leekduck.com/events/gigantamax-inteleon-max-b
+ attle-day-makeup/">[Makeup] Gigantamax Inteleon Max Battle Day</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Max Battles
+URL;VALUE=URI:https://leekduck.com/events/gigantamax-inteleon-max-battle-d
+ ay-makeup/
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-ba
+ ttle-day-makeup.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Battles — [Makeup] Gigantamax Intele
+ on Max Battle Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gi
+ gantamax-inteleon-max-battle-day-makeup.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+BEGIN:VEVENT
+UID:scraped-duck-gigantamax-toxtricity-max-battle-day-2027
+SEQUENCE:0
+DTSTAMP:20261226T164427Z
+DTSTART:20270123T140000Z
+DTEND:20270123T170000Z
+SUMMARY:Max Battles — Gigantamax Toxtricity Max Battle Day
+DESCRIPTION:<a href="https://leekduck.com/events/gigantamax-toxtricity-max
+ -battle-day-2027/">Gigantamax Toxtricity Max Battle Day</a>
+ORGANIZER;CN="LeekDuck c/o ScrapedDuck":
+CATEGORIES:Max Battles
+URL;VALUE=URI:https://leekduck.com/events/gigantamax-toxtricity-max-battle
+ -day-2027/
+IMAGE:https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-
+ 01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-
+ battle-day.jpg
+X-GOOGLE-CALENDAR-CONTENT-TITLE:Max Battles — Gigantamax Toxtricity Max 
+ Battle Day
+X-GOOGLE-CALENDAR-CONTENT-ICON:https://leekduck.com/assets/img/favicon/fav
+ icon-16x16.png
+X-GOOGLE-CALENDAR-CONTENT-URL:https://cdn.leekduck.com/assets/img/events/a
+ rticle-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gi
+ gantamax-toxtricity-max-battle-day.jpg
+X-GOOGLE-CALENDAR-CONTENT-TYPE:image/*
+END:VEVENT
+X-ORIGIN:https://leekduck.com/events/
+X-GENERATOR:ScrapedDuck
+X-GENERATOR-URL:https://github.com/bigfoott/ScrapedDuck
+END:VCALENDAR
